@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Third-party Maelstrom workbench (github.com/jepsen-io/maelstrom).
+# This is the downloaded test harness/tool, not part of this repo's own
+# code. See README for how to obtain it.
+/maelstrom/
+
+# Broadcast (Gossip Glomers challenge 3) is a work in progress, not yet
+# ready to publish. Left on disk, intentionally untracked.
+/maelstrom-broadcast/
+
+# Maelstrom test-run artifacts: logs, history, plots, and Lamport
+# diagrams written by the harness each time a solution is tested.
+**/store/
+
+# Compiled solution binaries (built by `go install` into $GOPATH/bin,
+# or if built locally with `go build -o <name>`).
+/maelstrom-echo/maelstrom-echo
+/maelstrom-unique-ids/maelstrom-unique-ids
+*.test
